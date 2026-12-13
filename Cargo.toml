@@ -50,8 +50,8 @@ clap = { version = "4", features = ["derive", "env"] }
 dotenv = { package = "dotenvy", version = "0.15" }
 hex = "0.4.3"
 libc = "0.2"
-metrics = "0.24.6"
-metrics-exporter-prometheus = { version = "0.18.3", default-features = false, features = [
+metrics = "0.25.1"
+metrics-exporter-prometheus = { version = "0.19.0", default-features = false, features = [
     "http-listener",
 ] }
 num-traits = "0.2.19"
